@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Geeta Mirashi 👋
 
-I'm a [your profession/role, e.g., Software Developer | Aspiring Data Scientist] based in [your location, e.g., Mumbai, India]. Passionate about [your interests, e.g., building web apps with React and exploring AI].
+ I am currently undergoing intensive training as a Java Full Stack Developer Trainee at KodNest, where I am learning to design, develop, and deploy full-stack web applications using modern tools and technologies.
 
 ![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=geetamirashi&show_icons=true&theme=radical&hide_border=true)
 
@@ -12,23 +12,23 @@ I'm a [your profession/role, e.g., Software Developer | Aspiring Data Scientist]
 
 ## 🚀 About Me
 
-- 🔭 **Currently working on:** [e.g., A personal portfolio website or an open-source ML project]
-- 🌱 **Learning:** [e.g., Python, Docker, or Machine Learning basics]
-- 👯 **Open to collaborate on:** [e.g., Web development, data analysis, or fun hackathons]
+- 🔭 **Currently working on: [e.g., A personal portfolio website or an open-source ML project]
+- 🌱 **Learning:Java, Python, HTML, CSS, JavaScript, SQL, Docker, or Machine Learning basics
+- 👯 **Open to collaborate on:** Web development
 - 💬 **Ask me about:** [e.g., Coding tips, travel stories, or favorite tech stacks]
-- 📫 **How to reach me:** [your email or contact, e.g., hi@yourdomain.com]
-- 😄 **Pronouns:** [e.g., she/her]
-- ⚡ **Fun fact:** [e.g., I once coded a bot that predicts coffee cravings!]
+- 📫 **How to reach me: email: mirashigeeta03@gmail.com
+- 😄 **Pronouns: she/her
+
 
 ## 🛠️ Tech Stack
 
 | Category | Technologies |
 |----------|--------------|
-| Languages | JavaScript, Python, HTML/CSS |
-| Frameworks | React, Node.js, Flask |
+| Languages | Java, JavaScript, Python, HTML/CSS ,SQL|
+| Frameworks | React, Node.js|
 | Tools | Git, VS Code, Docker |
-| Databases | MongoDB, PostgreSQL |
-| Others | AWS, CI/CD |
+| Databases | MongoDB, MySQL |
+
 
 *(Customize this table with your actual skills!)*
 
@@ -48,10 +48,9 @@ I'm a [your profession/role, e.g., Software Developer | Aspiring Data Scientist]
 
 ## 🤝 Connect with Me
 
-- [LinkedIn](https://linkedin.com/in/yourprofile)
-- [Twitter/X](https://x.com/yourhandle)
-- [Portfolio](https://your-link.com)
-- [Email](mailto:your-email@example.com)
+- [LinkedIn]https://www.linkedin.com/in/geeta-mirashi-57685b253?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BiaIQzijBQ8ieTKyL5EYWZQ%3D%3D
+
+- [Email]mirashigeeta03@gmail.com
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=geetamirashi&style=flat-square&color=blue" alt="Visitor Count" />
